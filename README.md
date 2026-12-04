@@ -1,0 +1,2 @@
+# AI-ENABLED-PREDICTIVE-MAINTENANCE-SYSTEM-FOR-INDUSTRIAL-ROTATING-MACHINES-USING-IOT-AND-RTOS
+Developed an ESP32-based AI-enabled Predictive Machine Health Monitoring System using ADXL345, INA219, and DHT11 sensors to monitor vibration, current, and temperature. Implemented FreeRTOS for real-time processing, MQTT and AI  for remote monitoring and automatic motor shutdown under critical conditions.
